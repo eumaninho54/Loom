@@ -1550,24 +1550,24 @@
     },
     {
       "type": "patch",
-      "file": "ReactCommon/react/renderer/components/textinput/BaseTextInputProps.cpp",
-      "area": "text",
-      "layer": "core",
-      "baseHash": "0fc7825c4eabe698dfc2d54ec3f35934061e4de20db61d67188670ef9647ccae"
-    },
-    {
-      "type": "patch",
-      "file": "ReactCommon/react/renderer/components/textinput/BaseTextInputProps.h",
-      "area": "text",
-      "layer": "core",
-      "baseHash": "24dfed60a202f65f957ce876ad613a42f927367784ff38b0f761c5501a35f6bf"
-    },
-    {
-      "type": "patch",
       "file": "ReactCommon/react/renderer/components/view/YogaLayoutableShadowNode.h",
       "area": "compat",
       "layer": "core",
       "baseHash": "d7a0a6efcb7a9d4d1f53385fd4a8c01be394a9bb6855132c7548cf332a556c5a"
+    },
+    {
+      "type": "patch",
+      "file": "ReactCommon/react/renderer/components/textinput/platform/ios/react/renderer/components/iostextinput/TextInputProps.h",
+      "area": "misc",
+      "baseHash": "e5618739679b7b131d5602148f07cb04b5025ea254a529c3a3b3ac88f2b89989",
+      "layer": "core"
+    },
+    {
+      "type": "patch",
+      "file": "ReactCommon/react/renderer/components/textinput/platform/ios/react/renderer/components/iostextinput/TextInputProps.cpp",
+      "area": "misc",
+      "baseHash": "622fa088b728a2a50cba87d51b360762c1c94a0c2b8d3132413a6182732cc067",
+      "layer": "core"
     },
     {
       "type": "patch",

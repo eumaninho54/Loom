@@ -133,6 +133,9 @@ function withLoom(config, projectRoot, options = {}) {
     resolver: {
       ...config.resolver,
       resolveRequest(context, moduleName, platform) {
+        if (platform === 'web') {
+          return (upstream || context.resolveRequest)(context, moduleName, platform);
+        }
         const resolve = upstream || context.resolveRequest;
         const fromRenderer = context.originModulePath.startsWith(rendererDir);
         if (fromRenderer && (moduleName === 'react-reconciler' || moduleName.startsWith('react-reconciler/'))) {
